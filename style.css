@@ -131,7 +131,7 @@ section.alt .card{border-color:#fff}
 .contact{background:var(--ink);color:#fff}
 .contact .sec-head h2,.contact .sec-head p{color:#fff}
 .contact .sec-head p{opacity:.75}
-.contact .grid3 .card{background:#1b1d22;border-color:#2a2d33}
+.contact .card{background:#1b1d22;border-color:#2a2d33}
 .contact .card p{color:#c9ccd2}
 .contact .card h3 a{color:#fff}
 .contact .big{font-size:26px;font-weight:800;letter-spacing:-.01em}
